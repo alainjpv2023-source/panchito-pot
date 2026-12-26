@@ -1,0 +1,17 @@
+node_modules/
+dist/
+*.jks
+*.keystore
+*.p12
+*.pepk
+*.pem
+*.key
+keystore.properties
+*password*
+.env*
+*.aab
+*.apk
+.gradle/
+build/
+local.properties
+adapters/android/app/src/main/assets/
